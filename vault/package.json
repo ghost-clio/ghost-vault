@@ -1,0 +1,26 @@
+{
+  "name": "ghost-vault",
+  "version": "0.1.0",
+  "description": "AI-driven funding rate vault for Ranger Build-A-Bear Hackathon",
+  "scripts": {
+    "init-vault": "ts-node src/init-vault.ts",
+    "add-drift": "ts-node src/add-drift-adaptor.ts",
+    "run-strategy": "ts-node src/strategy-runner.ts",
+    "backtest": "ts-node src/backtest.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@drift-labs/sdk": "^2.92.0",
+    "@solana/web3.js": "^1.95.0",
+    "@solana/spl-token": "^0.4.0",
+    "@voltr/vault-sdk": "^0.2.0",
+    "dotenv": "^16.4.0",
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0",
+    "@types/bn.js": "^5.1.0"
+  }
+}
